@@ -3,6 +3,7 @@ name: Update Trailhead Stats
 on:
   schedule:
     - cron: '0 0 * * *' # Runs daily
+  workflow_dispatch: # Lets you run it by hand
 
 jobs:
   update-stats:
